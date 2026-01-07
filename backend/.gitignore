@@ -1,0 +1,12 @@
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+*.class
+*.log
+
+.idea
+*.iml
+.classpath
+.project
+.settings/
