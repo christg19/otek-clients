@@ -2,6 +2,12 @@
 
 Full-stack application for managing customers and their addresses, built with Java Spring Boot and React.
 
+## Screenshots
+
+![Screenshot 1](1.png)
+![Screenshot 2](2.png)
+![Screenshot 3](3.png)
+
 ## Technologies
 
 ### Backend
